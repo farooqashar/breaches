@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
 import { BrowserRouter, Switch, Route } from "react-router-dom";
-import Home from "./pages/Home.js";
-import DataTypes from "./pages/dataTypes.js";
-import Breaches from "./pages/breaches.js";
+import Home from "./pages/Home.jsx";
+import DataTypes from "./pages/dataTypes.jsx";
+import Breaches from "./pages/breaches.jsx";
 
 import "./App.css";
 
