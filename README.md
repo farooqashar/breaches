@@ -4,7 +4,7 @@ This site built using React displays various breaches from different entities an
 
 ## Getting Started
 
-This project uses [Vite](https://vite.dev/) and requires Node.js 22.12+ (see `.nvmrc`).
+This project uses [Vite](https://vite.dev/) and requires Node.js 22.22.2+ (or 24.15+) (see `.nvmrc`).
 
 ```sh
 npm install
